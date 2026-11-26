@@ -1,6 +1,6 @@
 # PDF to Text & Markdown Extractor
 
-Give it PDF URLs, get clean text, Markdown and metadata for each one, ready for LLM and RAG pipelines. Reading order, columns, headings, lists, links and bookmarks are rebuilt. No OCR. You pay only for PDFs whose text was extracted.
+Extracts text, Markdown and metadata from PDF URLs, one record per PDF: page count, outline, links, dates, language, SHA-256. Text layer only: no OCR (scans return no_text, free), no author field. Optional per-page text and changed-only mode. Use for RAG over text-based PDFs.
 
 **▶ Run it on Apify Store: https://apify.com/far003/pdf-to-text-markdown-extractor**
 
@@ -114,7 +114,7 @@ print(items)
 
 ## Pricing
 
-Pay per result — see the current price on the Store page.
+Pay per event, no subscription. The current price, and what is free, is on the [Apify Store page](https://apify.com/far003/pdf-to-text-markdown-extractor).
 
 ## Data source & licence
 
